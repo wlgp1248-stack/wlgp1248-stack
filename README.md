@@ -50,7 +50,30 @@
 - **공유까지** &nbsp; 메신저 보고 문구 자동 작성, 엑셀 · PDF 저장
 - **안전하게** &nbsp; 데이터는 서버로 보내지 않고 브라우저 안에서만 처리
 
-<sub>— 사내 업무용 도구라 코드는 비공개입니다. 이미지는 예시 데이터로 만든 일러스트예요.</sub>
+<br>
+
+<p align="center"><sub><b>PLATE 1</b> &nbsp;—&nbsp; 한눈에 보기 · 오늘의 숫자, 목표 달성률, 14일 추이, 시간대별 매출</sub></p>
+<p align="center"><img src="assets/screenshots/01-overview.png" width="100%" alt="일일 매출 리포트 — 한눈에 보기"></p>
+
+<p align="center"><sub><b>PLATE 2</b> &nbsp;—&nbsp; 우먼즈 심층 분석 · 7·14·30일 누적, 중분류별 매출, 매출 80% 핵심 상품</sub></p>
+<p align="center"><img src="assets/screenshots/03-women.png" width="100%" alt="우먼즈 심층 분석"></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/02-products.png" width="100%" alt="상품 순위 베스트·워스트 20"><br>
+      <sub><b>PLATE 3</b> — 상품 순위 · 베스트·워스트 20, 순위 변동</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/05-catpromo.png" width="100%" alt="카테고리 프로모션 옵션 분석"><br>
+      <sub><b>PLATE 4</b> — 프로모션 성과와 컬러·사이즈 분석</sub><br><br>
+      <img src="assets/screenshots/06-summary.png" width="100%" alt="메신저 보고 문구 자동 작성"><br>
+      <sub><b>PLATE 5</b> — 메신저 보고 문구 자동 작성</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>— 사내 업무용 도구라 코드는 비공개입니다. 모든 화면은 가상 예시 데이터로 캡처했어요.</sub>
 
 <br>
 
