@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><style>
+    .en { font-family: 'Playfair Display', 'Didot', Georgia, 'Times New Roman', serif; }
+    .kr { font-family: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', 'Batang', serif; }
+    .sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', Arial, sans-serif; }
+  </style></defs>
+  <rect width="1200" height="300" fill="#D9432B"/>
+  <text x="56" y="210" class="en" font-size="300" fill="#141414" opacity=".9">“</text>
+  <text x="600" y="140" class="kr" font-size="50" font-weight="700" fill="#F4EFE6" text-anchor="middle" letter-spacing="-1">반복은 도구에게,</text>
+  <text x="600" y="206" class="kr" font-size="50" font-weight="700" fill="#141414" text-anchor="middle" letter-spacing="-1">판단은 사람에게.</text>
+  <line x1="540" y1="238" x2="660" y2="238" stroke="#141414" stroke-width="2"/>
+  <text x="600" y="266" class="sans" font-size="13" letter-spacing="4" fill="#141414" text-anchor="middle">안지혜 · THE AX ISSUE</text>
+</svg>
