@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <style>
+      .en { font-family: 'Playfair Display', 'Didot', 'Bodoni 72', Georgia, 'Times New Roman', serif; }
+      .kr { font-family: 'Noto Serif KR', 'Nanum Myeongjo', 'NanumMyeongjo', 'AppleMyungjo', 'Batang', serif; }
+      .sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#F4EFE6"/>
+      <circle cx="1" cy="1" r=".6" fill="#E9E2D4"/>
+      <circle cx="4" cy="4" r=".5" fill="#ECE5D8"/>
+    </pattern>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1200" height="720" fill="url(#grain)"/>
+  <rect x="24" y="24" width="1152" height="672" fill="none" stroke="#141414" stroke-width="1"/>
+
+  <!-- top line -->
+  <text x="60" y="70" class="sans" font-size="13" letter-spacing="4" fill="#141414" font-weight="700">VOL. 01</text>
+  <text x="600" y="70" class="sans" font-size="13" letter-spacing="4" fill="#8C857B" text-anchor="middle">THE AI TRANSFORMATION ISSUE</text>
+  <text x="1140" y="70" class="sans" font-size="13" letter-spacing="4" fill="#141414" text-anchor="end" font-weight="700">DEC 2026</text>
+  <line x1="60" y1="88" x2="1140" y2="88" stroke="#141414" stroke-width="1"/>
+
+  <!-- masthead -->
+  <text x="54" y="232" class="en" font-size="168" font-weight="700" fill="#141414" letter-spacing="-5">the<tspan font-style="italic" fill="#D9432B" dx="44">AX</tspan><tspan dx="44">issue</tspan></text>
+  <line x1="60" y1="262" x2="1140" y2="262" stroke="#141414" stroke-width="3"/>
+  <line x1="60" y1="270" x2="1140" y2="270" stroke="#141414" stroke-width="1"/>
+
+  <!-- cover visual: sun + rising bars (the daily sales report) -->
+  <g transform="translate(880 470)">
+    <circle r="190" fill="#D9432B"/>
+    <circle r="190" fill="none" stroke="#141414" stroke-width="1" transform="translate(14 14)"/>
+    <g fill="#F4EFE6">
+      <rect x="-118" y="40" width="34" height="70"/>
+      <rect x="-70" y="0" width="34" height="110"/>
+      <rect x="-22" y="-40" width="34" height="150"/>
+      <rect x="26" y="-18" width="34" height="128"/>
+      <rect x="74" y="-86" width="34" height="196"/>
+    </g>
+    <polyline points="-101,10 -53,-30 -5,-70 43,-48 91,-116" fill="none" stroke="#141414" stroke-width="3"/>
+    <circle cx="91" cy="-116" r="7" fill="#141414"/>
+    <line x1="-140" y1="110" x2="130" y2="110" stroke="#141414" stroke-width="2"/>
+  </g>
+  <text x="1140" y="690" class="sans" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="end">FIG. 1 — DAILY SALES REPORT, AUTOMATED</text>
+
+  <!-- cover story -->
+  <text x="60" y="330" class="sans" font-size="14" letter-spacing="5" fill="#D9432B" font-weight="700">COVER STORY</text>
+  <text x="58" y="402" class="kr" font-size="60" font-weight="700" fill="#141414" letter-spacing="-2">MD가</text>
+  <text x="58" y="476" class="kr" font-size="60" font-weight="700" fill="#141414" letter-spacing="-2">코딩을 시작했다</text>
+  <text x="60" y="518" class="sans" font-size="17" fill="#141414">젝시믹스 MD <tspan font-weight="700">안지혜</tspan>의 AI 업무 자동화 기록</text>
+
+  <!-- cover lines -->
+  <line x1="60" y1="556" x2="420" y2="556" stroke="#141414" stroke-width="1"/>
+  <text x="60" y="590" class="sans" font-size="15" fill="#141414"><tspan fill="#D9432B" font-weight="700">P.03</tspan>  하루 1시간을 돌려받는 법 — 일일 매출 리포트</text>
+  <text x="60" y="620" class="sans" font-size="15" fill="#141414"><tspan fill="#D9432B" font-weight="700">P.04</tspan>  AI에게 질문받으며 일하는 4가지 원칙</text>
+  <text x="60" y="650" class="sans" font-size="15" fill="#141414"><tspan fill="#D9432B" font-weight="700">P.02</tspan>  비개발자의 6단계 AX 여정</text>
+
+  <!-- barcode -->
+  <g transform="translate(470 600)" fill="#141414">
+    <rect x="0" width="2" height="54"/><rect x="5" width="1" height="54"/><rect x="9" width="3" height="54"/>
+    <rect x="15" width="1" height="54"/><rect x="19" width="2" height="54"/><rect x="24" width="4" height="54"/>
+    <rect x="31" width="1" height="54"/><rect x="35" width="2" height="54"/><rect x="40" width="1" height="54"/>
+    <rect x="44" width="3" height="54"/><rect x="50" width="1" height="54"/><rect x="54" width="2" height="54"/>
+    <rect x="59" width="4" height="54"/><rect x="66" width="1" height="54"/><rect x="70" width="2" height="54"/>
+    <rect x="75" width="1" height="54"/><rect x="79" width="3" height="54"/><rect x="85" width="2" height="54"/>
+  </g>
+  <text x="470" y="672" class="sans" font-size="9" letter-spacing="1.5" fill="#141414">MD × AI · 001</text>
+</svg>
