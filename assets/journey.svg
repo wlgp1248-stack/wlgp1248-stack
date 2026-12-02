@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs><style>
+    .en { font-family: 'Playfair Display', 'Didot', Georgia, 'Times New Roman', serif; }
+    .kr { font-family: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', 'Batang', serif; }
+    .sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', Arial, sans-serif; }
+  </style></defs>
+  <rect width="1200" height="340" fill="#F4EFE6"/>
+  <!-- rising path -->
+  <line x1="80" y1="250" x2="1120" y2="250" stroke="#141414" stroke-width="1"/>
+  <polyline points="120,230 300,212 480,190 660,160 840,124 1020,84" fill="none" stroke="#D9432B" stroke-width="2.5" stroke-dasharray="1 0"/>
+  <g class="sans">
+    <!-- step: x positions 120..1020 step 180 -->
+    <g transform="translate(120 0)">
+      <line x1="0" y1="230" x2="0" y2="250" stroke="#141414"/><circle cy="230" r="9" fill="#F4EFE6" stroke="#141414" stroke-width="2"/>
+      <text y="70" class="en" font-size="40" font-style="italic" fill="#141414" text-anchor="middle">i.</text>
+      <text y="106" font-size="19" font-weight="700" fill="#141414" text-anchor="middle">진단</text>
+      <text y="132" font-size="13" fill="#5E584F" text-anchor="middle">반복 업무 찾기</text>
+      <text y="282" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="middle">DIAGNOSE</text>
+    </g>
+    <g transform="translate(300 0)">
+      <line x1="0" y1="212" x2="0" y2="250" stroke="#141414"/><circle cy="212" r="9" fill="#F4EFE6" stroke="#141414" stroke-width="2"/>
+      <text y="70" class="en" font-size="40" font-style="italic" fill="#141414" text-anchor="middle">ii.</text>
+      <text y="106" font-size="19" font-weight="700" fill="#141414" text-anchor="middle">설계</text>
+      <text y="132" font-size="13" fill="#5E584F" text-anchor="middle">질문받으며 요구사항 정리</text>
+      <text y="282" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="middle">DESIGN</text>
+    </g>
+    <g transform="translate(480 0)">
+      <line x1="0" y1="190" x2="0" y2="250" stroke="#141414"/><circle cy="190" r="9" fill="#F4EFE6" stroke="#141414" stroke-width="2"/>
+      <text y="70" class="en" font-size="40" font-style="italic" fill="#141414" text-anchor="middle">iii.</text>
+      <text y="106" font-size="19" font-weight="700" fill="#141414" text-anchor="middle">첫 버전</text>
+      <text y="132" font-size="13" fill="#5E584F" text-anchor="middle">예시 데이터로 완성</text>
+      <text y="282" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="middle">BUILD</text>
+    </g>
+    <g transform="translate(660 0)">
+      <line x1="0" y1="160" x2="0" y2="250" stroke="#141414"/><circle cy="160" r="9" fill="#F4EFE6" stroke="#141414" stroke-width="2"/>
+      <text y="70" class="en" font-size="40" font-style="italic" fill="#141414" text-anchor="middle">iv.</text>
+      <text y="106" font-size="19" font-weight="700" fill="#141414" text-anchor="middle">개선</text>
+      <text y="132" font-size="13" fill="#5E584F" text-anchor="middle">UI·UX 30가지</text>
+      <text y="282" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="middle">REFINE</text>
+    </g>
+    <g transform="translate(840 0)">
+      <line x1="0" y1="124" x2="0" y2="250" stroke="#141414"/><circle cy="124" r="9" fill="#F4EFE6" stroke="#141414" stroke-width="2"/>
+      <text y="56" class="en" font-size="40" font-style="italic" fill="#141414" text-anchor="middle">v.</text>
+      <text y="86" font-size="19" font-weight="700" fill="#141414" text-anchor="middle">심화</text>
+      <text y="108" font-size="13" fill="#5E584F" text-anchor="middle">우먼즈 누적·기여도</text>
+      <text y="282" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="middle">DEEPEN</text>
+    </g>
+    <g transform="translate(1020 0)">
+      <line x1="0" y1="84" x2="0" y2="250" stroke="#141414"/><circle cy="84" r="12" fill="#D9432B"/>
+      <text y="50" class="en" font-size="40" font-style="italic" fill="#D9432B" text-anchor="middle">vi.</text>
+      <text y="62" font-size="19" font-weight="700" fill="#141414" text-anchor="middle" dy="0" opacity="0">.</text>
+      <text x="22" y="122" font-size="19" font-weight="700" fill="#141414">확장</text>
+      <text x="22" y="146" font-size="13" fill="#5E584F">Git · GitHub</text>
+      <text x="22" y="166" font-size="13" fill="#5E584F">AI 스킬 설치</text>
+      <text y="282" font-size="11" letter-spacing="2" fill="#D9432B" text-anchor="middle" font-weight="700">EXPAND</text>
+    </g>
+  </g>
+  <text x="80" y="322" class="sans" font-size="12" letter-spacing="3" fill="#8C857B">FIG. 2 — FROM REPETITION TO TOOLS, IN TWO DAYS</text>
+</svg>
