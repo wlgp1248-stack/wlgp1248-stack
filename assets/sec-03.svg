@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs><style>
+    .en { font-family: 'Playfair Display', 'Didot', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', Arial, sans-serif; }
+  </style></defs>
+  <rect width="1200" height="150" fill="#F4EFE6"/>
+  <line x1="40" y1="22" x2="1160" y2="22" stroke="#141414" stroke-width="1"/>
+  <text x="40" y="118" class="en" font-size="104" font-weight="700" fill="#D9432B" letter-spacing="-4">03</text>
+  <text x="196" y="86" class="en" font-size="46" font-style="italic" fill="#141414">Feature Story</text>
+  <text x="198" y="118" class="sans" font-size="16" fill="#141414" font-weight="700">일일 매출 리포트  <tspan fill="#8C857B" font-weight="400">— 하루 1시간을 돌려받는 법</tspan></text>
+  <text x="1160" y="52" class="sans" font-size="12" letter-spacing="4" fill="#8C857B" text-anchor="end">THE AX ISSUE · P.03</text>
+  <line x1="40" y1="138" x2="1160" y2="138" stroke="#141414" stroke-width="3"/>
+</svg>
