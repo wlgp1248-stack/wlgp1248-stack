@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <defs><style>
+    .en { font-family: 'Playfair Display', 'Didot', Georgia, 'Times New Roman', serif; }
+    .kr { font-family: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', 'Batang', serif; }
+    .sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', Arial, sans-serif; }
+  </style></defs>
+  <rect width="1200" height="560" fill="#F4EFE6"/>
+  <line x1="600" y1="40" x2="600" y2="520" stroke="#141414" stroke-width="1"/>
+
+  <!-- LEFT PAGE: the number -->
+  <text x="60" y="74" class="sans" font-size="13" letter-spacing="5" fill="#D9432B" font-weight="700">BY THE NUMBERS</text>
+  <text x="52" y="250" class="en" font-size="210" font-weight="700" fill="#141414" letter-spacing="-10">60</text>
+  <text x="330" y="250" class="en" font-size="90" font-style="italic" fill="#D9432B">→</text>
+  <text x="440" y="250" class="en" font-size="210" font-weight="700" fill="#D9432B" letter-spacing="-10">1</text>
+  <text x="62" y="292" class="sans" font-size="14" letter-spacing="4" fill="#8C857B">MINUTES / DAY</text>
+  <line x1="60" y1="322" x2="540" y2="322" stroke="#141414" stroke-width="1"/>
+  <text x="60" y="372" class="kr" font-size="27" font-weight="700" fill="#141414">매일 아침의 엑셀 정리를,</text>
+  <text x="60" y="412" class="kr" font-size="27" font-weight="700" fill="#141414">파일 하나 끌어다 놓기로.</text>
+  <text x="60" y="458" class="sans" font-size="15" fill="#5E584F">자사몰·ERP 주문 엑셀을 넣으면 리포트와</text>
+  <text x="60" y="482" class="sans" font-size="15" fill="#5E584F">메신저 보고 문구까지 자동으로 완성돼요.</text>
+
+  <!-- RIGHT PAGE: stylized report -->
+  <g transform="translate(650 60)">
+    <rect width="500" height="440" fill="#FFFFFF" stroke="#141414" stroke-width="1"/>
+    <rect width="500" height="44" fill="#141414"/>
+    <text x="20" y="28" class="sans" font-size="14" font-weight="700" fill="#F4EFE6" letter-spacing="2">XEXYMIX</text>
+    <text x="112" y="28" class="sans" font-size="13" fill="#8C857B">일일 매출 리포트</text>
+    <circle cx="470" cy="22" r="6" fill="#D9432B"/>
+    <!-- kpi -->
+    <rect x="20" y="64" width="200" height="86" fill="#141414"/>
+    <text x="36" y="92" class="sans" font-size="11" fill="#8C857B" letter-spacing="1">일 매출</text>
+    <text x="36" y="126" class="en" font-size="30" font-weight="700" fill="#F4EFE6">39.1M</text>
+    <text x="150" y="126" class="sans" font-size="12" fill="#FF8597" font-weight="700">▲5.5%</text>
+    <rect x="232" y="64" width="118" height="86" fill="#F4EFE6"/>
+    <text x="246" y="92" class="sans" font-size="11" fill="#8C857B">주문</text>
+    <text x="246" y="126" class="en" font-size="24" font-weight="700" fill="#141414">407</text>
+    <rect x="362" y="64" width="118" height="86" fill="#F4EFE6"/>
+    <text x="376" y="92" class="sans" font-size="11" fill="#8C857B">객단가</text>
+    <text x="376" y="126" class="en" font-size="24" font-weight="700" fill="#141414">96K</text>
+    <!-- bars -->
+    <text x="20" y="182" class="sans" font-size="11" fill="#8C857B" letter-spacing="1">14 DAYS</text>
+    <g fill="#D9D3C7">
+      <rect x="20" y="246" width="20" height="44"/><rect x="48" y="236" width="20" height="54"/><rect x="76" y="240" width="20" height="50"/>
+      <rect x="104" y="222" width="20" height="68"/><rect x="132" y="214" width="20" height="76"/><rect x="160" y="226" width="20" height="64"/>
+      <rect x="188" y="204" width="20" height="86"/><rect x="216" y="200" width="20" height="90"/>
+    </g>
+    <rect x="244" y="194" width="20" height="96" fill="#141414"/>
+    <!-- pareto -->
+    <text x="290" y="182" class="sans" font-size="11" fill="#8C857B" letter-spacing="1">WOMEN'S · TOP 80%</text>
+    <g fill="#141414"><rect x="290" y="200" width="16" height="90"/><rect x="310" y="222" width="16" height="68"/><rect x="330" y="238" width="16" height="52"/><rect x="350" y="250" width="16" height="40"/></g>
+    <g fill="#D9D3C7"><rect x="370" y="262" width="16" height="28"/><rect x="390" y="270" width="16" height="20"/><rect x="410" y="276" width="16" height="14"/><rect x="430" y="280" width="16" height="10"/><rect x="450" y="283" width="16" height="7"/></g>
+    <polyline points="298,250 318,226 338,212 358,203 378,198 398,195 418,193 438,192 458,191" fill="none" stroke="#D9432B" stroke-width="2"/>
+    <line x1="20" y1="290" x2="480" y2="290" stroke="#141414"/>
+    <!-- table rows -->
+    <g class="sans" font-size="12" fill="#141414">
+      <rect x="20" y="306" width="20" height="20" fill="#141414"/><text x="26" y="321" fill="#F4EFE6" font-weight="700">1</text>
+      <text x="52" y="321" font-weight="700">웜 롱패딩 코트</text><text x="480" y="321" text-anchor="end">15.7%</text>
+      <line x1="20" y1="336" x2="480" y2="336" stroke="#E6E0D4"/>
+      <rect x="20" y="346" width="20" height="20" fill="#141414"/><text x="26" y="361" fill="#F4EFE6" font-weight="700">2</text>
+      <text x="52" y="361" font-weight="700">경량 덕다운 패딩</text><text x="480" y="361" text-anchor="end">14.8%</text>
+      <line x1="20" y1="376" x2="480" y2="376" stroke="#E6E0D4"/>
+      <rect x="20" y="386" width="20" height="20" fill="#141414"/><text x="26" y="401" fill="#F4EFE6" font-weight="700">3</text>
+      <text x="52" y="401" font-weight="700">보아 플리스 집업</text><text x="480" y="401" text-anchor="end">8.7%</text>
+    </g>
+    <text x="250" y="428" class="sans" font-size="10" fill="#8C857B" text-anchor="middle" letter-spacing="1">ILLUSTRATION · SAMPLE DATA</text>
+  </g>
+  <text x="1150" y="540" class="sans" font-size="11" letter-spacing="2" fill="#8C857B" text-anchor="end">FIG. 3 — THE REPORT, REIMAGINED</text>
+</svg>
