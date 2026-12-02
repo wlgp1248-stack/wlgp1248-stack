@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <style>
+      .en { font-family: 'Playfair Display', 'Didot', Georgia, 'Times New Roman', serif; }
+      .kr { font-family: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', 'Batang', serif; }
+      .sans { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="#141414"/>
+  <text x="60" y="78" class="en" font-size="54" font-style="italic" fill="#F4EFE6">Contents</text>
+  <text x="62" y="112" class="sans" font-size="12" letter-spacing="4" fill="#8C857B">IN THIS ISSUE</text>
+  <line x1="60" y1="140" x2="440" y2="140" stroke="#D9432B" stroke-width="3"/>
+  <text x="60" y="190" class="kr" font-size="20" fill="#F4EFE6">반복은 도구에게,</text>
+  <text x="60" y="222" class="kr" font-size="20" fill="#F4EFE6">판단은 사람에게.</text>
+
+  <g class="sans" font-size="17" fill="#F4EFE6">
+    <g transform="translate(560 70)">
+      <text x="0" y="0" class="en" font-size="28" fill="#D9432B" font-style="italic">01</text>
+      <text x="56" y="-2">Editor's Letter <tspan fill="#8C857B" font-size="14">— 에디터의 말</tspan></text>
+      <line x1="56" y1="14" x2="540" y2="14" stroke="#3A3A3A" stroke-dasharray="2 5"/>
+      <text x="580" y="-2" text-anchor="end" fill="#8C857B">p.01</text>
+    </g>
+    <g transform="translate(560 128)">
+      <text x="0" y="0" class="en" font-size="28" fill="#D9432B" font-style="italic">02</text>
+      <text x="56" y="-2">The Journey <tspan fill="#8C857B" font-size="14">— 비개발자의 6단계 AX 여정</tspan></text>
+      <line x1="56" y1="14" x2="540" y2="14" stroke="#3A3A3A" stroke-dasharray="2 5"/>
+      <text x="580" y="-2" text-anchor="end" fill="#8C857B">p.02</text>
+    </g>
+    <g transform="translate(560 186)">
+      <text x="0" y="0" class="en" font-size="28" fill="#D9432B" font-style="italic">03</text>
+      <text x="56" y="-2">Feature Story <tspan fill="#8C857B" font-size="14">— 일일 매출 리포트</tspan></text>
+      <line x1="56" y1="14" x2="540" y2="14" stroke="#3A3A3A" stroke-dasharray="2 5"/>
+      <text x="580" y="-2" text-anchor="end" fill="#8C857B">p.03</text>
+    </g>
+    <g transform="translate(560 244)">
+      <text x="0" y="0" class="en" font-size="28" fill="#D9432B" font-style="italic">04</text>
+      <text x="56" y="-2">The Method <tspan fill="#8C857B" font-size="14">— AI와 일하는 법</tspan></text>
+      <line x1="56" y1="14" x2="540" y2="14" stroke="#3A3A3A" stroke-dasharray="2 5"/>
+      <text x="580" y="-2" text-anchor="end" fill="#8C857B">p.04</text>
+    </g>
+  </g>
+</svg>
